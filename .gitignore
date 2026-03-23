@@ -1,0 +1,29 @@
+# Data artifacts (generated at runtime)
+artifacts/
+exports/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.cbm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+*.log
